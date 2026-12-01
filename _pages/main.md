@@ -167,8 +167,6 @@ Work in Progress
 =========
 ---
 
-**The Subjective User Cost of Labor**
-
 **Subjective Growth-at-Risk**
 
 **Carbon Regulation, ESG Decoupling, and Board Oversight** with [Huisun Eom](https://airm.postech.ac.kr/airm/mem/member.do) and [Kwangmin Jung](https://airm.postech.ac.kr/airm/mem/director.do)
