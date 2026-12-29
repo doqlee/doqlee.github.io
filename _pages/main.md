@@ -87,7 +87,7 @@ I received my Ph.D. in Economics from New York University (NYU) in 2026.
 * Interests: Macroeconomics, Asset Pricing
 * Email: [dlee2@imf.org](mailto:dlee2@imf.org)
 
-[**[CV]**](../files/CV_Do_Lee.pdf?v=20261229b)
+[**[CV]**](../files/CV_Do_Lee.pdf?v=20261229c)
 <br>
 
 <div id="Research">
@@ -114,11 +114,11 @@ Equity prices comove strongly across countries, while cross-border equity flows 
 </div>
 
 **Subjective Growth-at-Risk** \
-<a href="#/" onclick="visib('SGAR2026')">[Abstract]</a> [[PDF]](../files/subjective_growth_at_risk.pdf?v=20261228a) <a id="sgar_ssrn" href="https://papers.ssrn.com/abstract=7880558" style="display: none">[SSRN]</a>
+<a href="#/" onclick="visib('SGAR2026')">[Abstract]</a> [[PDF]](../files/subjective_growth_at_risk.pdf?v=20261229a) <a id="sgar_ssrn" href="https://papers.ssrn.com/abstract=7880558" style="display: none">[SSRN]</a>
 <div id="SGAR2026" style="display: none; text-align: justify; line-height: 1.2" >
-How do forecasters revise their beliefs about downside risk? I use survey densities to test whether revisions to the mean, spread, and tails predict errors in subsequent forecasts. Across thirteen panels of professional forecasters, subsequent outcomes imply that spread revisions overreact: about one fifth of each revision in perceived uncertainty is excessive. Mean revisions show little overreaction on average, while revisions to the 5th percentile overreact by about 15 percent. In a model where forecasters of US real GDP growth learn about time-varying volatility and the risk of a sharp downturn from public and private signals, diagnostic expectations about uncertainty produce overreaction in both tails, with less in the upper tail than in the data.
+How do forecasters revise their beliefs about downside risk? I use density forecasts to test whether revisions to the mean, spread, and tails predict errors in subsequent forecasts. Across thirteen panels of professional forecasters, subsequent outcomes imply that spread revisions overreact: about one fifth of each revision in perceived uncertainty is excessive. Mean revisions show little overreaction on average, while revisions to the 5th percentile overreact by about 15 percent. In a model where forecasters of US real GDP growth learn about time-varying volatility and the risk of a sharp downturn from public and private signals, diagnostic expectations about uncertainty produce overreaction in both tails, with less in the upper tail than in the data.
 <br>
-<IMG src="../files/SGAR2026.png"  alt="SGAR2026" style="width:90%; height:auto;"/>
+<IMG src="../files/SGAR2026.png?v=20261229a"  alt="SGAR2026" style="width:90%; height:auto;"/>
 </div>
 
 **The Prestakes of Stock Market Investing** \
@@ -174,6 +174,8 @@ How does unconventional monetary policy affect corporate capital structure and i
 Work in Progress
 =========
 ---
+
+**When Does AI Move Markets? Identifying AI News Shocks and Their Global Spillovers** with [Viral Acharya](https://pages.stern.nyu.edu/~sternfin/vacharya/public_html/~vacharya.htm) and [Yunhui Zhao](https://yunhuizhao.weebly.com/)
 
 **Carbon Regulation, ESG Decoupling, and Board Oversight** with [Huisun Eom](https://airm.postech.ac.kr/airm/mem/member.do) and [Kwangmin Jung](https://airm.postech.ac.kr/airm/mem/director.do)
 
