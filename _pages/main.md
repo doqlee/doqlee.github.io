@@ -114,7 +114,7 @@ Equity prices comove strongly across countries, while cross-border equity flows 
 </div>
 
 **Subjective Growth-at-Risk** \
-<a href="#/" onclick="visib('SGAR2026')">[Abstract]</a> [[PDF]](../files/subjective_growth_at_risk.pdf?v=20261229a) <a id="sgar_ssrn" href="https://papers.ssrn.com/abstract=7880558" style="display: none">[SSRN]</a>
+<a href="#/" onclick="visib('SGAR2026')">[Abstract]</a> [[PDF]](../files/subjective_growth_at_risk.pdf?v=20261229a) [[SSRN]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7880558)
 <div id="SGAR2026" style="display: none; text-align: justify; line-height: 1.2" >
 How do forecasters revise their beliefs about downside risk? I use density forecasts to test whether revisions to the mean, spread, and tails predict errors in subsequent forecasts. Across thirteen panels of professional forecasters, subsequent outcomes imply that spread revisions overreact: about one fifth of each revision in perceived uncertainty is excessive. Mean revisions show little overreaction on average, while revisions to the 5th percentile overreact by about 15 percent. In a model where forecasters of US real GDP growth learn about time-varying volatility and the risk of a sharp downturn from public and private signals, diagnostic expectations about uncertainty produce overreaction in both tails, with less in the upper tail than in the data.
 <br>
@@ -267,11 +267,4 @@ Professor: [Jess Benhabib](https://sites.google.com/site/jessbenhabib/home?authu
     x.style.display = "block";
   }
 }
- /* Show the SSRN link once SSRN has posted the paper (its DOI then exists) */
- fetch("https://doi.org/api/handles/10.2139/ssrn.7880558")
-  .then(function(r) { return r.json(); })
-  .then(function(d) {
-    if (d.responseCode === 1) { document.getElementById("sgar_ssrn").style.display = "inline"; }
-  })
-  .catch(function() {});
 </script>
