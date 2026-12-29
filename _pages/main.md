@@ -106,7 +106,7 @@ This paper studies asset prices and unemployment when firms' expectations deviat
 </div>
 
 **Diagnostic Expectations and the Global Financial Cycle** \
-<a href="#/" onclick="visib('DEGFC2026')">[Abstract]</a> [[PDF]](../files/diagnostic_expectations_gfc.pdf?v=20261229d) [[SSRN]](https://papers.ssrn.com/abstract=7706139) [[Slides]](../files/slides_gfc.pdf?v=20261229d)
+<a href="#/" onclick="visib('DEGFC2026')">[Abstract]</a> [[PDF]](../files/diagnostic_expectations_gfc.pdf?v=20261229e) [[SSRN]](https://papers.ssrn.com/abstract=7706139) [[Slides]](../files/slides_gfc.pdf?v=20261229d)
 <div id="DEGFC2026" style="display: none; text-align: justify; line-height: 1.2" >
 Equity prices comove strongly across countries, while cross-border equity flows comove much less. This paper studies the role of expectations in explaining this feature of the global financial cycle. Using analysts' earnings forecasts for firms in 95 countries over 1995 to 2024, I extract a real-time global belief factor from forecast revisions. Long-horizon forecasts over-react to global news but not to local news. Global optimism comes with a boom in the global financial cycle and predicts a reversal. In a multi-country model with diagnostic expectations, foreign and home investors over-react to the same global news. The model, disciplined by the forecast errors, generates the boom and the reversal, strong comovement in returns, and little comovement in flows.
 <br>
