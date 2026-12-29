@@ -113,6 +113,14 @@ Equity prices co-move strongly across countries, while cross-border equity flows
 <IMG src="../files/DEGFC2026.png"  alt="DEGFC2026" style="width:90%; height:auto;"/>
 </div>
 
+**Subjective Growth-at-Risk** \
+<a href="#/" onclick="visib('SGAR2026')">[Abstract]</a> [[PDF]](../files/subjective_growth_at_risk.pdf?v=20261228a)
+<div id="SGAR2026" style="display: none; text-align: justify; line-height: 1.2" >
+How do forecasters revise their beliefs about downside risk? I use survey densities to test whether revisions to the mean, spread, and tails predict errors in subsequent forecasts. Across thirteen panels of professional forecasters, subsequent outcomes imply that spread revisions overreact: about one fifth of each revision in perceived uncertainty is excessive. Mean revisions show little overreaction on average, while revisions to the 5th percentile overreact by about 15 percent. In a model where forecasters of US real GDP growth learn about time-varying volatility and the risk of a sharp downturn from public and private signals, diagnostic expectations about uncertainty produce overreaction in both tails, with less in the upper tail than in the data.
+<br>
+<IMG src="../files/SGAR2026.png"  alt="SGAR2026" style="width:90%; height:auto;"/>
+</div>
+
 **The Prestakes of Stock Market Investing** \
 (with [Francesco Bianchi](https://sites.google.com/view/francescobianchi/), [Sydney Ludvigson](https://www.sydneyludvigson.com/), and [Sai Ma](https://saimaecon.com/)) \
 NBER Working Paper No. 34420, 2025 \
@@ -166,8 +174,6 @@ How does unconventional monetary policy affect corporate capital structure and i
 Work in Progress
 =========
 ---
-
-**Subjective Growth-at-Risk**
 
 **Carbon Regulation, ESG Decoupling, and Board Oversight** with [Huisun Eom](https://airm.postech.ac.kr/airm/mem/member.do) and [Kwangmin Jung](https://airm.postech.ac.kr/airm/mem/director.do)
 
