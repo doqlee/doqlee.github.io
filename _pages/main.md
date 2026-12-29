@@ -87,7 +87,7 @@ I received my Ph.D. in Economics from New York University (NYU) in 2026.
 * Interests: Macroeconomics, Asset Pricing
 * Email: [dlee2@imf.org](mailto:dlee2@imf.org)
 
-[**[CV]**](../files/CV_Do_Lee.pdf?v=20261229a)
+[**[CV]**](../files/CV_Do_Lee.pdf?v=20261229b)
 <br>
 
 <div id="Research">
