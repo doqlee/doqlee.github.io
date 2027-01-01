@@ -102,15 +102,15 @@ Working Papers
 <div id="BDUF" style="display: none; text-align: justify; line-height: 1.2" >
 This paper studies asset prices and unemployment when firms' expectations deviate from an objective benchmark. Using machine learning forecasts as a benchmark for objective beliefs, I quantify distortions in survey forecasts of corporate cash flows. Survey forecasts overreact to cash flow news, while machine forecasts show no significant overreaction at any individual horizon. In a present-value decomposition across firms, the cash-flow component's share of hiring dispersion is 38.7 percentage points higher under survey forecasts than under machine forecasts. Following idiosyncratic upward revisions to cash flow forecasts, firms hire more, while their valuations overshoot and then partly reverse. A standard search-and-matching model with firms' measured beliefs about cash flows generates 51% of the standard deviation of unemployment and 85% of the cross-sectional standard deviation of hiring, against 7% and 37% under full-information rational expectations. Beliefs that raise asset valuations also raise the value firms attach to new hires, generating comovement between stock prices and hiring.
 <br>
-<IMG src="../files/time_series_cycle_h20.png"  alt="BDUF" style="width:90%; height:auto;"/>
+<IMG src="../files/time_series_cycle_h20.png?v=20270101a"  alt="BDUF" style="width:90%; height:auto;"/>
 </div>
 
 **Diagnostic Expectations and the Global Financial Cycle** \
 <a href="#/" onclick="visib('DEGFC2026')">[Abstract]</a> [[PDF]](../files/diagnostic_expectations_gfc.pdf?v=20270101b) [[SSRN]](https://papers.ssrn.com/abstract=7706139) [[Slides]](../files/slides_gfc.pdf?v=20270101a)
 <div id="DEGFC2026" style="display: none; text-align: justify; line-height: 1.2" >
-Equity prices comove strongly across countries, while cross-border equity flows comove much less. This paper studies the role of expectations in explaining this feature of the global financial cycle. Using analysts' earnings forecasts for firms in 95 countries over 1995 to 2024, I extract a real-time global belief factor from forecast revisions. Long-horizon forecasts over-react to global news but not to local news. Global optimism comes with a boom in the global financial cycle and predicts a reversal. In a multi-country model with diagnostic expectations, foreign and home investors over-react to the same global news. The model, disciplined by the forecast errors, generates the boom and the reversal, strong comovement in returns, and little comovement in flows.
+Equity prices co-move strongly across countries, whereas gross cross-border equity flows co-move much less. This paper studies the role of expectations in explaining this feature of the global financial cycle. Using analysts' earnings forecasts for firms in 95 countries over 1995 to 2024, I extract a real-time global belief factor from forecast revisions. Long-horizon forecasts overreact to global news but not to local news. Global optimism comes with a boom in the global financial cycle and predicts a reversal. In a multi-country model with diagnostic expectations, foreign and home investors overreact to the same global news. I discipline the model with the forecast errors, and it generates the boom and the reversal, strong co-movement in returns, and little co-movement in gross flows.
 <br>
-<IMG src="../files/DEGFC2026.png"  alt="DEGFC2026" style="width:90%; height:auto;"/>
+<IMG src="../files/DEGFC2026.png?v=20270101a"  alt="DEGFC2026" style="width:90%; height:auto;"/>
 </div>
 
 **Subjective Growth-at-Risk** \
