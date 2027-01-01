@@ -98,7 +98,7 @@ Working Papers
 ---
 
 **Belief Distortions, Asset Prices, and Unemployment Fluctuations** \
-<a href="#/" onclick="visib('BDUF')">[Abstract]</a> [[PDF]](../files/belief_distortions_unemployment_fluctuations.pdf?v=20270101d) [[SSRN]](https://papers.ssrn.com/abstract=5226836) [[Slides]](../files/slides.pdf?v=20270101a)   
+<a href="#/" onclick="visib('BDUF')">[Abstract]</a> [[PDF]](../files/belief_distortions_unemployment_fluctuations.pdf?v=20270101e) [[SSRN]](https://papers.ssrn.com/abstract=5226836) [[Slides]](../files/slides.pdf?v=20270101a)   
 <div id="BDUF" style="display: none; text-align: justify; line-height: 1.2" >
 This paper studies asset prices and unemployment when firms' expectations deviate from an objective benchmark. Using machine learning forecasts as a benchmark for objective beliefs, I quantify distortions in survey forecasts of corporate cash flows. Survey forecasts overreact to cash flow news, while machine forecasts show no significant overreaction at any individual horizon. In a present-value decomposition across firms, the cash-flow component's share of hiring dispersion is 38.7 percentage points higher under survey forecasts than under machine forecasts. Following idiosyncratic upward revisions to cash flow forecasts, firms hire more, while their valuations overshoot and then partly reverse. A standard search-and-matching model with firms' measured beliefs about cash flows generates 51% of the standard deviation of unemployment and 85% of the cross-sectional standard deviation of hiring, against 7% and 37% under full-information rational expectations. Beliefs that raise asset valuations also raise the value firms attach to new hires, generating comovement between stock prices and hiring.
 <br>
@@ -114,7 +114,7 @@ Equity prices comove strongly across countries, while cross-border equity flows 
 </div>
 
 **Subjective Growth-at-Risk** \
-<a href="#/" onclick="visib('SGAR2026')">[Abstract]</a> [[PDF]](../files/subjective_growth_at_risk.pdf?v=20270101a) [[SSRN]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7880558)
+<a href="#/" onclick="visib('SGAR2026')">[Abstract]</a> [[PDF]](../files/subjective_growth_at_risk.pdf?v=20270101b) [[SSRN]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7880558)
 <div id="SGAR2026" style="display: none; text-align: justify; line-height: 1.2" >
 How do forecasters revise their beliefs about downside risk? I use density forecasts to test whether revisions to the mean, spread, and tails predict errors in subsequent forecasts. Across thirteen panels of professional forecasters, subsequent outcomes imply that spread revisions overreact: about one fifth of each revision in perceived uncertainty is excessive. Mean revisions show little overreaction on average, while revisions to the 5th percentile overreact by about 15 percent. In a model where forecasters of US real GDP growth learn about time-varying volatility and the risk of a sharp downturn from public and private signals, diagnostic expectations about uncertainty produce overreaction in both tails.
 <br>
